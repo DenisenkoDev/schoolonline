@@ -19,15 +19,11 @@ func main() {
 
 	fmt.Println("pass:", crypto.GeneratePassword())
 
-	// GoTo
 	GoToInit()
 	routes.GoToPathHTML()
 	routes.GoToRunRoutes()
 	createtable.GoToCreateTable()
 
-	// os.Exit(1)
-
-	// запуск БД
 	postgree.RunDB()
 	defer postgree.MainDB.Close()
 	defer postgree.MainDBX.Close()

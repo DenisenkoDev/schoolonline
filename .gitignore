@@ -4,6 +4,7 @@
 *.sh
 *.dv
 *.log
+*.md
 .vscode
 nginx/
 templates/
